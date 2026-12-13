@@ -1,0 +1,26 @@
+name: Lean 4 Formal Verification CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  workflow_dispatch:
+
+jobs:
+  verify:
+    name: Build, Verify Proofs & Run Audit CLI
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Lean 4 project with lean-action
+        uses: leanprover/lean-action@v1
+
+      - name: Enforce zero-sorry / zero-axiom proof integrity
+        run: python3 scripts/check_proofs.py
+
+      - name: Run formal audit CLI report
+        run: lake exe sinolex --all

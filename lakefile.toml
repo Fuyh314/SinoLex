@@ -1,0 +1,10 @@
+name = "SinoLex"
+version = "0.1.0"
+defaultTargets = ["sinolex"]
+
+[[lean_lib]]
+name = "SinoLex"
+
+[[lean_exe]]
+name = "sinolex"
+root = "Main"

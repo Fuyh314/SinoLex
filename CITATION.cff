@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "SinoLex: Formal Verification and Automated Loophole Auditing of Mainland China Securities Regulations in Lean 4"
+message: "If you use this software or formalization in academic research or regulatory analysis, please cite it using the metadata below."
+type: software
+version: "0.1.0"
+date-released: "2026-12-13"
+license: Apache-2.0
+keywords:
+  - Lean 4
+  - Formal Verification
+  - Computational Law
+  - Financial Regulation
+  - China Securities Law
+  - Automated Loophole Detection
+  - CEGAR
+  - Deontic Logic
+authors:
+  - name: "SinoLex Contributors"
+abstract: >-
+  A machine-checked Lean 4 formalization and automated multi-step loophole
+  auditing framework for Mainland China's multi-tier securities regulatory
+  system (National Laws, State Council Regulations, Supreme People's Court
+  Judicial Interpretations, and CSRC Departmental Rules). Features a formally
+  verified bounded BFS state-space explorer, economic-rationality and
+  cross-statute CEGAR false-positive triage, and zero-sorry kernel proofs of
+  16 cross-statutory conflicts and multi-step bypass vulnerabilities.
