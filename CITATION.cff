@@ -5,6 +5,8 @@ type: software
 version: "0.1.0"
 date-released: "2026-12-13"
 license: Apache-2.0
+repository-code: "https://github.com/Fuyh314/SinoLex"
+url: "https://github.com/Fuyh314/SinoLex"
 keywords:
   - Lean 4
   - Formal Verification
@@ -15,7 +17,8 @@ keywords:
   - CEGAR
   - Deontic Logic
 authors:
-  - name: "SinoLex Contributors"
+  - name: "Fuyh314"
+    alias: "Fuyh314"
 abstract: >-
   A machine-checked Lean 4 formalization and automated multi-step loophole
   auditing framework for Mainland China's multi-tier securities regulatory

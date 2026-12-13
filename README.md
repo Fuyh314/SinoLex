@@ -4,6 +4,7 @@
 
 [English README](README_EN.md) · [详细审计报告](docs/AUDIT_REPORT.md) · [架构与方法论](docs/ARCHITECTURE.md) · [官方法规溯源清单](docs/STATUTES_SOURCES.md) · [贡献指南](CONTRIBUTING.md)
 
+[![Lean 4 CI](https://github.com/Fuyh314/SinoLex/actions/workflows/lean_action_ci.yml/badge.svg)](https://github.com/Fuyh314/SinoLex/actions/workflows/lean_action_ci.yml)
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0-blue.svg)](https://lean-lang.org/)
 [![Zero Sorry](https://img.shields.io/badge/Proofs-0%20sorry%20%7C%200%20axioms-brightgreen.svg)](scripts/check_proofs.py)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-orange.svg)](LICENSE)
@@ -92,7 +93,7 @@ powershell -ExecutionPolicy Bypass -File elan-init.ps1
 ### 2. 编译并验证全部定理（约 10–30 秒）
 
 ```bash
-git clone https://github.com/<your-username>/SinoLex.git
+git clone https://github.com/Fuyh314/SinoLex.git
 cd SinoLex
 
 # 编译并由 Lean 4 内核校验所有定理（要求 0 errors, 0 warnings）

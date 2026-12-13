@@ -4,6 +4,7 @@
 
 [中文 README](README.md) · [Detailed Audit Report (ZH)](docs/AUDIT_REPORT.md) · [Architecture & Methodology](docs/ARCHITECTURE.md) · [Statutory Provenance](docs/STATUTES_SOURCES.md) · [Contributing](CONTRIBUTING.md)
 
+[![Lean 4 CI](https://github.com/Fuyh314/SinoLex/actions/workflows/lean_action_ci.yml/badge.svg)](https://github.com/Fuyh314/SinoLex/actions/workflows/lean_action_ci.yml)
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0-blue.svg)](https://lean-lang.org/)
 [![Zero Sorry](https://img.shields.io/badge/Proofs-0%20sorry%20%7C%200%20axioms-brightgreen.svg)](scripts/check_proofs.py)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-orange.svg)](LICENSE)
@@ -39,6 +40,8 @@ Rather than treating legal formalization solely as a deterministic calculator (*
 Install [`elan`](https://github.com/leanprover/elan), then run:
 
 ```bash
+git clone https://github.com/Fuyh314/SinoLex.git
+cd SinoLex
 lake build
 python3 scripts/check_proofs.py
 lake exe sinolex --all
